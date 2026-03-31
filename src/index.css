@@ -1,0 +1,55 @@
+.loader{
+  width: 50px;
+  height: 50px;
+  border: 5px solid #ccc;
+  border-top: 5px solid black;
+  border-left: 5px solid black;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 100px auto;
+}
+
+@keyframes spin{
+  0%{transform: rotate(0deg);}
+  100%{transform: rotate(360deg);}
+}
+
+
+.cardContainer{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.searchInput{
+ padding:  12px;
+ width: 300px;
+ border-radius: 20px;
+ border: 1px solid #ccc;
+ margin-bottom: 20px;
+ outline: none;
+}
+.searchInput:focus{
+  border-color: #007bff;
+
+}
+.retryBtn{
+  padding: 8px 12px;
+  margin-top: 10px;
+  border: none;
+  background-color: red;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.errorBox{
+  text-align: center;
+  margin-top: 100px;
+}
+.container{
+  padding:30px 20px;
+  text-align: center;
+  background-image: linear-gradient(to right bottom, rgb(33, 5, 56), rgb(70, 17, 81), rgb(118, 103, 201), rgb(11, 11, 58));
+  min-height: 1000px;
+}
